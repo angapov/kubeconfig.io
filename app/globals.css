@@ -112,7 +112,7 @@ summary:focus-visible {
   align-items: center;
   gap: 8px;
   padding: 8px 12px;
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: 11px;
   color: var(--ink);
   background: var(--surface);
@@ -125,7 +125,6 @@ summary:focus-visible {
 }
 
 .github-repo-link:hover {
-  border-color: #aebfd7;
   color: var(--blue-dark);
   box-shadow: 0 5px 14px rgba(16, 24, 40, 0.1);
   transform: translateY(-1px);
@@ -319,6 +318,10 @@ summary:focus-visible {
   gap: 9px;
   color: var(--muted);
   font-size: 12px;
+}
+
+.platform-controls > .schema-chip {
+  margin-left: 4px;
 }
 
 .schema-chip strong,
@@ -1767,6 +1770,11 @@ summary:focus-visible {
 
   .schema-chip small {
     display: none;
+  }
+
+  .platform-controls > .schema-chip {
+    margin-top: 4px;
+    margin-left: 0;
   }
 
   .platform-controls {
