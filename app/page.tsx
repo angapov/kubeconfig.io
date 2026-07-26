@@ -1500,9 +1500,6 @@ export default function Home() {
               ))}
             </select>
           </div>
-        </div>
-
-        <div className="topbar-actions">
           <div
             className={`schema-chip${schemaValidationPending ? " is-loading" : schemaValidationErrors.length > 0 ? " has-error" : ""}`}
             title={`Versioned ${platform} API schemas are bundled with this client-only site`}
@@ -1519,6 +1516,9 @@ export default function Home() {
               <small>{platform} v{version} · client-side</small>
             </span>
           </div>
+        </div>
+
+        <div className="topbar-actions">
           <a
             className="github-repo-link"
             href="https://github.com/angapov/kubeconfig.io"
