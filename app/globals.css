@@ -79,6 +79,7 @@ summary:focus-visible {
 
 .brand-block,
 .schema-chip,
+.topbar-actions,
 .platform-controls,
 .version-picker,
 .section-title,
@@ -96,6 +97,45 @@ summary:focus-visible {
 
 .brand-block {
   gap: 12px;
+}
+
+.topbar-actions {
+  justify-self: end;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+}
+
+.github-repo-link {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  color: var(--ink);
+  background: var(--surface);
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
+  transition: border-color 140ms ease, color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+
+.github-repo-link:hover {
+  border-color: #aebfd7;
+  color: var(--blue-dark);
+  box-shadow: 0 5px 14px rgba(16, 24, 40, 0.1);
+  transform: translateY(-1px);
+}
+
+.github-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  fill: currentColor;
 }
 
 .brand-mark {
@@ -1688,7 +1728,7 @@ summary:focus-visible {
     justify-self: center;
   }
 
-  .schema-chip {
+  .topbar-actions {
     grid-column: 2;
   }
 
@@ -1709,8 +1749,20 @@ summary:focus-visible {
 
 @media (max-width: 640px) {
   .topbar {
+    grid-template-columns: 1fr;
     padding: 12px 16px;
     gap: 14px;
+  }
+
+  .brand-block {
+    grid-column: 1;
+  }
+
+  .topbar-actions {
+    width: 100%;
+    grid-row: 2;
+    grid-column: 1;
+    justify-content: space-between;
   }
 
   .schema-chip small {
@@ -1718,6 +1770,8 @@ summary:focus-visible {
   }
 
   .platform-controls {
+    grid-row: 3;
+    grid-column: 1;
     width: 100%;
     align-items: stretch;
     flex-direction: column;
